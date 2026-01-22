@@ -1,0 +1,15 @@
+{
+  "image_file": "34.png",
+  "document_type": "PAN",
+  "first_name": "LAKSHMI",
+  "last_name": "TIWARI",
+  "name": "LAKSHMI TIWARI",
+  "father_name": "MUKESH TIWARI",
+  "date_of_birth": "1946-01-14",
+  "gender": "F",
+  "document_number": "LFMXU3780V",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

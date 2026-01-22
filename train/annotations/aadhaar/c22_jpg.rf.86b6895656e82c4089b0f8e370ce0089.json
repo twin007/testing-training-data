@@ -1,0 +1,14 @@
+{
+  "image_file": "c22_jpg.rf.86b6895656e82c4089b0f8e370ce0089.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "KAVITA",
+  "last_name": "MALHOTRA",
+  "name": "KAVITA MALHOTRA",
+  "date_of_birth": "1950-03-24",
+  "gender": "F",
+  "document_number": "XXXX XXXX 7304",
+  "address": "441, Patel Colony, Kolkata, West Bengal - 757924",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

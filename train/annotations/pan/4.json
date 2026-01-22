@@ -1,0 +1,15 @@
+{
+  "image_file": "4.png",
+  "document_type": "PAN",
+  "first_name": "KAVITA",
+  "last_name": "MISHRA",
+  "name": "KAVITA MISHRA",
+  "father_name": "SURESH MISHRA",
+  "date_of_birth": "2002-06-21",
+  "gender": "F",
+  "document_number": "OKPQU7232O",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

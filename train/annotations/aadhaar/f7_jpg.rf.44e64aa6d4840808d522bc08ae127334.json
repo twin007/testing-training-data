@@ -1,0 +1,14 @@
+{
+  "image_file": "f7_jpg.rf.44e64aa6d4840808d522bc08ae127334.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "RANI",
+  "last_name": "MEHTA",
+  "name": "RANI MEHTA",
+  "date_of_birth": "1993-06-21",
+  "gender": "F",
+  "document_number": "XXXX XXXX 6573",
+  "address": "129/4, Industrial Area, Near Main Market, Mumbai, Maharashtra - 813328",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,14 @@
+{
+  "image_file": "d12_jpg.rf.9c5780808b391744b59df6400d7db41a.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "MEENA",
+  "last_name": "VERMA",
+  "name": "MEENA VERMA",
+  "date_of_birth": "1967-08-11",
+  "gender": "F",
+  "document_number": "XXXX XXXX 3103",
+  "address": "House No. 450, Sector, Bengaluru, Karnataka",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

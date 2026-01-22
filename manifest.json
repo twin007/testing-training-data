@@ -1,0 +1,69 @@
+{
+  "dataset_name": "Identity Document Extraction Dataset",
+  "version": "1.0.0",
+  "created_date": "2026-01-22T17:44:50.949751",
+  "description": "Dataset for training AI-based identity document data extraction models",
+  "split_ratio": {
+    "train": 0.8,
+    "test": 0.2
+  },
+  "total_samples": {
+    "train": 80,
+    "test": 22,
+    "total": 102
+  },
+  "document_types": {
+    "aadhaar": {
+      "train_count": 25,
+      "test_count": 7,
+      "total": 32
+    },
+    "pan": {
+      "train_count": 29,
+      "test_count": 8,
+      "total": 37
+    },
+    "passport": {
+      "train_count": 18,
+      "test_count": 5,
+      "total": 23
+    },
+    "driving_license": {
+      "train_count": 8,
+      "test_count": 2,
+      "total": 10
+    }
+  },
+  "fields_extracted": [
+    "document_type",
+    "first_name",
+    "last_name",
+    "name",
+    "date_of_birth",
+    "gender",
+    "document_number",
+    "address"
+  ],
+  "supported_documents": [
+    {
+      "type": "Aadhaar",
+      "issuing_authority": "UIDAI",
+      "country": "India"
+    },
+    {
+      "type": "PAN",
+      "issuing_authority": "Income Tax Department",
+      "country": "India"
+    },
+    {
+      "type": "Passport",
+      "issuing_authority": "Ministry of External Affairs",
+      "country": "India"
+    },
+    {
+      "type": "Driving License",
+      "issuing_authority": "Regional Transport Office",
+      "country": "India"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "image_file": "14.png",
+  "document_type": "Passport",
+  "first_name": "RADHA",
+  "last_name": "KAPOOR",
+  "name": "RADHA KAPOOR",
+  "date_of_birth": "2003-11-27",
+  "gender": "F",
+  "document_number": "F9289908",
+  "address": "House No. 418, Shastri Nagar, Ahmedabad, Gujarat",
+  "place_of_birth": "Bengaluru",
+  "place_of_issue": "Indore",
+  "date_of_issue": "2024-03-19",
+  "date_of_expiry": "2034-03-19",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "test"
+}

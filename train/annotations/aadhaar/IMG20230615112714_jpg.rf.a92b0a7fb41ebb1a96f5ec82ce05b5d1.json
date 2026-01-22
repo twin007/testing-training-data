@@ -1,0 +1,14 @@
+{
+  "image_file": "IMG20230615112714_jpg.rf.a92b0a7fb41ebb1a96f5ec82ce05b5d1.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "ASHA",
+  "last_name": "PATEL",
+  "name": "ASHA PATEL",
+  "date_of_birth": "1969-10-12",
+  "gender": "F",
+  "document_number": "XXXX XXXX 7537",
+  "address": "271/18, Phase, Near Main Market, Kochi, Kerala - 322086",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

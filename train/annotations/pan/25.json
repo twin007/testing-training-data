@@ -1,0 +1,15 @@
+{
+  "image_file": "25.png",
+  "document_type": "PAN",
+  "first_name": "ASHOK",
+  "last_name": "KHANNA",
+  "name": "ASHOK KHANNA",
+  "father_name": "VIKRAM KHANNA",
+  "date_of_birth": "1969-03-06",
+  "gender": "M",
+  "document_number": "GKOGM9041O",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

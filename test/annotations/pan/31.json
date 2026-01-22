@@ -1,0 +1,15 @@
+{
+  "image_file": "31.png",
+  "document_type": "PAN",
+  "first_name": "GANESH",
+  "last_name": "BHATIA",
+  "name": "GANESH BHATIA",
+  "father_name": "SANJAY BHATIA",
+  "date_of_birth": "2007-07-12",
+  "gender": "M",
+  "document_number": "QQRSR3240U",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

@@ -1,0 +1,15 @@
+{
+  "image_file": "29.png",
+  "document_type": "PAN",
+  "first_name": "SNEHA",
+  "last_name": "SAXENA",
+  "name": "SNEHA SAXENA",
+  "father_name": "ARUN SAXENA",
+  "date_of_birth": "1988-02-28",
+  "gender": "F",
+  "document_number": "GGUPU4241N",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

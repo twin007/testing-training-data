@@ -1,0 +1,15 @@
+{
+  "image_file": "15.png",
+  "document_type": "PAN",
+  "first_name": "AJAY",
+  "last_name": "AGARWAL",
+  "name": "AJAY AGARWAL",
+  "father_name": "NITIN AGARWAL",
+  "date_of_birth": "2003-12-27",
+  "gender": "M",
+  "document_number": "HTEDO6994Q",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

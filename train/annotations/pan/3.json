@@ -1,0 +1,15 @@
+{
+  "image_file": "3.png",
+  "document_type": "PAN",
+  "first_name": "VIKRAM",
+  "last_name": "SHAH",
+  "name": "VIKRAM SHAH",
+  "father_name": "AJAY SHAH",
+  "date_of_birth": "1982-07-27",
+  "gender": "M",
+  "document_number": "UYAWO8814A",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

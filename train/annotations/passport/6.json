@@ -1,0 +1,19 @@
+{
+  "image_file": "6.png",
+  "document_type": "Passport",
+  "first_name": "ROHIT",
+  "last_name": "SAXENA",
+  "name": "ROHIT SAXENA",
+  "date_of_birth": "1959-04-23",
+  "gender": "M",
+  "document_number": "R9481739",
+  "address": "Flat 36, Building 11, Shastri Nagar, Jaipur - 754644",
+  "place_of_birth": "Lucknow",
+  "place_of_issue": "Coimbatore",
+  "date_of_issue": "2024-09-28",
+  "date_of_expiry": "2034-09-28",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

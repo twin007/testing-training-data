@@ -1,0 +1,15 @@
+{
+  "image_file": "35.png",
+  "document_type": "PAN",
+  "first_name": "RITA",
+  "last_name": "MALHOTRA",
+  "name": "RITA MALHOTRA",
+  "father_name": "SANJAY MALHOTRA",
+  "date_of_birth": "1980-12-27",
+  "gender": "F",
+  "document_number": "HMKRU3704O",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

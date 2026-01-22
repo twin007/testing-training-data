@@ -1,0 +1,15 @@
+{
+  "image_file": "8.png",
+  "document_type": "PAN",
+  "first_name": "MAHESH",
+  "last_name": "VERMA",
+  "name": "MAHESH VERMA",
+  "father_name": "RAVI VERMA",
+  "date_of_birth": "1984-10-04",
+  "gender": "M",
+  "document_number": "RHBTM8245I",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

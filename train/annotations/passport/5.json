@@ -1,0 +1,19 @@
+{
+  "image_file": "5.png",
+  "document_type": "Passport",
+  "first_name": "DIVYA",
+  "last_name": "SINGH",
+  "name": "DIVYA SINGH",
+  "date_of_birth": "1982-11-09",
+  "gender": "F",
+  "document_number": "E9089795",
+  "address": "182, Green Park, Delhi, Delhi - 401601",
+  "place_of_birth": "Pune",
+  "place_of_issue": "Ahmedabad",
+  "date_of_issue": "2024-09-16",
+  "date_of_expiry": "2034-09-16",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

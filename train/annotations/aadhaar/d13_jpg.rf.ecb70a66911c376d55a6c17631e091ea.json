@@ -1,0 +1,14 @@
+{
+  "image_file": "d13_jpg.rf.ecb70a66911c376d55a6c17631e091ea.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "AMIT",
+  "last_name": "BANSAL",
+  "name": "AMIT BANSAL",
+  "date_of_birth": "1966-06-12",
+  "gender": "M",
+  "document_number": "XXXX XXXX 8428",
+  "address": "396/8, Ambedkar Street, Near Main Market, Bengaluru, Karnataka - 996865",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

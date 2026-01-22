@@ -1,0 +1,15 @@
+{
+  "image_file": "13.png",
+  "document_type": "PAN",
+  "first_name": "RADHA",
+  "last_name": "KAPOOR",
+  "name": "RADHA KAPOOR",
+  "father_name": "AMIT KAPOOR",
+  "date_of_birth": "1974-02-21",
+  "gender": "F",
+  "document_number": "SAYNS4228L",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

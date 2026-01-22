@@ -1,0 +1,15 @@
+{
+  "image_file": "11.png",
+  "document_type": "PAN",
+  "first_name": "POOJA",
+  "last_name": "SHAH",
+  "name": "POOJA SHAH",
+  "father_name": "RAKESH SHAH",
+  "date_of_birth": "2007-12-07",
+  "gender": "F",
+  "document_number": "OOZHZ7484I",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

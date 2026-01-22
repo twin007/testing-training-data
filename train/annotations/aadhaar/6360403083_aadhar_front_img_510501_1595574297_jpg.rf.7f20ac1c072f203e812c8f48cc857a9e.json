@@ -1,0 +1,14 @@
+{
+  "image_file": "6360403083_aadhar_front_img_510501_1595574297_jpg.rf.7f20ac1c072f203e812c8f48cc857a9e.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "MOHAN",
+  "last_name": "MEHTA",
+  "name": "MOHAN MEHTA",
+  "date_of_birth": "1994-02-09",
+  "gender": "M",
+  "document_number": "XXXX XXXX 4150",
+  "address": "64/10, Lake View, Near Main Market, Bengaluru, Karnataka - 678856",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

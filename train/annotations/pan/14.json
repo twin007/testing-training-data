@@ -1,0 +1,15 @@
+{
+  "image_file": "14.png",
+  "document_type": "PAN",
+  "first_name": "PALLAVI",
+  "last_name": "KAPOOR",
+  "name": "PALLAVI KAPOOR",
+  "father_name": "RAVI KAPOOR",
+  "date_of_birth": "1999-02-26",
+  "gender": "F",
+  "document_number": "MPJAW3979P",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

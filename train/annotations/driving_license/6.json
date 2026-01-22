@@ -1,0 +1,21 @@
+{
+  "image_file": "6.jpg",
+  "document_type": "Driving License",
+  "first_name": "POOJA",
+  "last_name": "KHANNA",
+  "name": "POOJA KHANNA",
+  "date_of_birth": "1975-06-21",
+  "gender": "F",
+  "document_number": "KA03-20229158272",
+  "address": "417, Shastri Nagar, Vadodara, Gujarat - 197992",
+  "rto_code": "KA03",
+  "date_of_issue": "2019-04-03",
+  "date_of_validity": "2039-04-03",
+  "vehicle_class": [
+    "HMV"
+  ],
+  "blood_group": "B-",
+  "issuing_authority": "RTO KA03",
+  "country": "India",
+  "split": "train"
+}

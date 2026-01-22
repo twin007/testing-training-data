@@ -1,0 +1,19 @@
+{
+  "image_file": "19.png",
+  "document_type": "Passport",
+  "first_name": "RAKESH",
+  "last_name": "SAXENA",
+  "name": "RAKESH SAXENA",
+  "date_of_birth": "1950-12-01",
+  "gender": "M",
+  "document_number": "S8225192",
+  "address": "4/5, Tilak Road, Near Main Market, Lucknow, Uttar Pradesh - 321494",
+  "place_of_birth": "Mumbai",
+  "place_of_issue": "Hyderabad",
+  "date_of_issue": "2020-03-02",
+  "date_of_expiry": "2030-03-02",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,14 @@
+{
+  "image_file": "g18_jpg.rf.1875bdeebd76309d19505673d5f24bcd.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SEEMA",
+  "last_name": "TIWARI",
+  "name": "SEEMA TIWARI",
+  "date_of_birth": "1957-11-14",
+  "gender": "F",
+  "document_number": "XXXX XXXX 2545",
+  "address": "House No. 371, Sector, Visakhapatnam, Andhra Pradesh",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

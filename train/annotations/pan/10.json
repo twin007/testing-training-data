@@ -1,0 +1,15 @@
+{
+  "image_file": "10.png",
+  "document_type": "PAN",
+  "first_name": "NEHA",
+  "last_name": "AGARWAL",
+  "name": "NEHA AGARWAL",
+  "father_name": "RAVI AGARWAL",
+  "date_of_birth": "1997-08-24",
+  "gender": "F",
+  "document_number": "LEYNB5082D",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

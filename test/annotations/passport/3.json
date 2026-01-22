@@ -1,0 +1,19 @@
+{
+  "image_file": "3.png",
+  "document_type": "Passport",
+  "first_name": "DEEPAK",
+  "last_name": "MEHTA",
+  "name": "DEEPAK MEHTA",
+  "date_of_birth": "1986-07-18",
+  "gender": "M",
+  "document_number": "B8545279",
+  "address": "Flat 5, Building 3, Gandhi Nagar, Bhopal - 972097",
+  "place_of_birth": "Surat",
+  "place_of_issue": "Visakhapatnam",
+  "date_of_issue": "2022-10-25",
+  "date_of_expiry": "2032-10-25",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "test"
+}

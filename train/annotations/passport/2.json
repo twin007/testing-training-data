@@ -1,0 +1,19 @@
+{
+  "image_file": "2.png",
+  "document_type": "Passport",
+  "first_name": "MANOJ",
+  "last_name": "BHATIA",
+  "name": "MANOJ BHATIA",
+  "date_of_birth": "1958-12-25",
+  "gender": "M",
+  "document_number": "V6431983",
+  "address": "House No. 67, Industrial Area, Jaipur, Rajasthan",
+  "place_of_birth": "Ahmedabad",
+  "place_of_issue": "Mumbai",
+  "date_of_issue": "2015-07-03",
+  "date_of_expiry": "2025-07-03",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

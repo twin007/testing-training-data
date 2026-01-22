@@ -1,0 +1,21 @@
+{
+  "image_file": "7.jpg",
+  "document_type": "Driving License",
+  "first_name": "SUNITA",
+  "last_name": "DESAI",
+  "name": "SUNITA DESAI",
+  "date_of_birth": "1991-01-14",
+  "gender": "F",
+  "document_number": "MH04-20148926478",
+  "address": "192/12, Subhash Marg, Near Main Market, Patna, Bihar - 185569",
+  "rto_code": "MH04",
+  "date_of_issue": "2020-03-15",
+  "date_of_validity": "2040-03-15",
+  "vehicle_class": [
+    "MCWG"
+  ],
+  "blood_group": "B+",
+  "issuing_authority": "RTO MH04",
+  "country": "India",
+  "split": "train"
+}

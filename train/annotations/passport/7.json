@@ -1,0 +1,19 @@
+{
+  "image_file": "7.png",
+  "document_type": "Passport",
+  "first_name": "MOHAN",
+  "last_name": "KHANNA",
+  "name": "MOHAN KHANNA",
+  "date_of_birth": "2005-02-10",
+  "gender": "M",
+  "document_number": "S8441741",
+  "address": "Flat 4, Building 16, Ambedkar Street, Indore - 774591",
+  "place_of_birth": "Chennai",
+  "place_of_issue": "Bengaluru",
+  "date_of_issue": "2021-12-18",
+  "date_of_expiry": "2031-12-18",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

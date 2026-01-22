@@ -1,0 +1,14 @@
+{
+  "image_file": "d35_jpg.rf.b22c8879d0307e0b196f6aa79c50ab6b.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "DEEPAK",
+  "last_name": "SHAH",
+  "name": "DEEPAK SHAH",
+  "date_of_birth": "1960-03-10",
+  "gender": "M",
+  "document_number": "XXXX XXXX 9317",
+  "address": "233/6, MG Road, Near Main Market, Jaipur, Rajasthan - 624902",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

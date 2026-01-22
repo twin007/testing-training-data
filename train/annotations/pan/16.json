@@ -1,0 +1,15 @@
+{
+  "image_file": "16.png",
+  "document_type": "PAN",
+  "first_name": "GANESH",
+  "last_name": "SHAH",
+  "name": "GANESH SHAH",
+  "father_name": "ARUN SHAH",
+  "date_of_birth": "2002-12-13",
+  "gender": "M",
+  "document_number": "CEKMR7561Y",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,14 @@
+{
+  "image_file": "g24_jpg.rf.7c546bc81ab049d2e69c391a9ff5cc2c.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "RAKESH",
+  "last_name": "SINGH",
+  "name": "RAKESH SINGH",
+  "date_of_birth": "1997-02-09",
+  "gender": "M",
+  "document_number": "XXXX XXXX 5272",
+  "address": "127/20, Sector, Near Main Market, Coimbatore, Tamil Nadu - 141672",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

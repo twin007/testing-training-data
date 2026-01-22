@@ -1,0 +1,15 @@
+{
+  "image_file": "37.png",
+  "document_type": "PAN",
+  "first_name": "NARESH",
+  "last_name": "SINHA",
+  "name": "NARESH SINHA",
+  "father_name": "AJAY SINHA",
+  "date_of_birth": "1998-04-26",
+  "gender": "M",
+  "document_number": "UXREL6661S",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

@@ -1,0 +1,19 @@
+{
+  "image_file": "18.png",
+  "document_type": "Passport",
+  "first_name": "RAKESH",
+  "last_name": "TIWARI",
+  "name": "RAKESH TIWARI",
+  "date_of_birth": "1966-08-24",
+  "gender": "M",
+  "document_number": "L8202195",
+  "address": "Flat 48, Building 2, Industrial Area, Bhopal - 175576",
+  "place_of_birth": "Bengaluru",
+  "place_of_issue": "Visakhapatnam",
+  "date_of_issue": "2015-08-24",
+  "date_of_expiry": "2025-08-24",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

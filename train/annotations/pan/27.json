@@ -1,0 +1,15 @@
+{
+  "image_file": "27.png",
+  "document_type": "PAN",
+  "first_name": "MAHESH",
+  "last_name": "TIWARI",
+  "name": "MAHESH TIWARI",
+  "father_name": "SHYAM TIWARI",
+  "date_of_birth": "1948-06-02",
+  "gender": "M",
+  "document_number": "MBJFI7211I",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

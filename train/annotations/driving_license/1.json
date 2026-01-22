@@ -1,0 +1,21 @@
+{
+  "image_file": "1.jpg",
+  "document_type": "Driving License",
+  "first_name": "GOPAL",
+  "last_name": "GOEL",
+  "name": "GOPAL GOEL",
+  "date_of_birth": "2002-01-18",
+  "gender": "M",
+  "document_number": "WB02-20136192009",
+  "address": "Flat 24, Building 8, Rajiv Gandhi Road, Indore - 145814",
+  "rto_code": "WB02",
+  "date_of_issue": "2019-08-18",
+  "date_of_validity": "2039-08-18",
+  "vehicle_class": [
+    "TRANS"
+  ],
+  "blood_group": "O-",
+  "issuing_authority": "RTO WB02",
+  "country": "India",
+  "split": "train"
+}

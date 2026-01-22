@@ -1,0 +1,14 @@
+{
+  "image_file": "d48_jpg.rf.14770c413ed697cb051291b80c47902c.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "MEENA",
+  "last_name": "BHATIA",
+  "name": "MEENA BHATIA",
+  "date_of_birth": "1952-10-06",
+  "gender": "F",
+  "document_number": "XXXX XXXX 3724",
+  "address": "House No. 227, Industrial Area, Chennai, Tamil Nadu",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

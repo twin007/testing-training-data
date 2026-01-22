@@ -1,0 +1,15 @@
+{
+  "image_file": "5.png",
+  "document_type": "PAN",
+  "first_name": "SITA",
+  "last_name": "SINHA",
+  "name": "SITA SINHA",
+  "father_name": "SHYAM SINHA",
+  "date_of_birth": "1991-07-21",
+  "gender": "F",
+  "document_number": "DOIOO8460K",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,22 @@
+{
+  "image_file": "2.jpg",
+  "document_type": "Driving License",
+  "first_name": "DINESH",
+  "last_name": "AGARWAL",
+  "name": "DINESH AGARWAL",
+  "date_of_birth": "1961-06-25",
+  "gender": "M",
+  "document_number": "KA03-20201878547",
+  "address": "House No. 21, Subhash Marg, Indore, Madhya Pradesh",
+  "rto_code": "KA03",
+  "date_of_issue": "2020-05-24",
+  "date_of_validity": "2040-05-24",
+  "vehicle_class": [
+    "HGMV",
+    "HMV"
+  ],
+  "blood_group": "AB-",
+  "issuing_authority": "RTO KA03",
+  "country": "India",
+  "split": "train"
+}

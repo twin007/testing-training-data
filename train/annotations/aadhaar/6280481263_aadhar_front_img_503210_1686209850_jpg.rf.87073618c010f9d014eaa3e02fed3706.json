@@ -1,0 +1,14 @@
+{
+  "image_file": "6280481263_aadhar_front_img_503210_1686209850_jpg.rf.87073618c010f9d014eaa3e02fed3706.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SWATI",
+  "last_name": "BHATIA",
+  "name": "SWATI BHATIA",
+  "date_of_birth": "1955-10-21",
+  "gender": "F",
+  "document_number": "XXXX XXXX 5563",
+  "address": "House No. 128, Tilak Road, Pune, Maharashtra",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

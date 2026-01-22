@@ -1,0 +1,14 @@
+{
+  "image_file": "images_jpg.rf.663601c309a6cda5a7c3e023cae49ac8.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SITA",
+  "last_name": "IYER",
+  "name": "SITA IYER",
+  "date_of_birth": "1959-12-13",
+  "gender": "F",
+  "document_number": "XXXX XXXX 5333",
+  "address": "111/13, Park Street, Near Main Market, Chennai, Tamil Nadu - 197251",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

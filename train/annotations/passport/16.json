@@ -1,0 +1,19 @@
+{
+  "image_file": "16.png",
+  "document_type": "Passport",
+  "first_name": "REKHA",
+  "last_name": "PILLAI",
+  "name": "REKHA PILLAI",
+  "date_of_birth": "1973-12-16",
+  "gender": "F",
+  "document_number": "J8434202",
+  "address": "House No. 370, Park Street, Visakhapatnam, Andhra Pradesh",
+  "place_of_birth": "Bengaluru",
+  "place_of_issue": "Kochi",
+  "date_of_issue": "2024-01-26",
+  "date_of_expiry": "2034-01-26",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,21 @@
+{
+  "image_file": "10.jpg",
+  "document_type": "Driving License",
+  "first_name": "ASHOK",
+  "last_name": "BANSAL",
+  "name": "ASHOK BANSAL",
+  "date_of_birth": "1997-03-05",
+  "gender": "M",
+  "document_number": "MH14-20109062973",
+  "address": "Flat 33, Building 17, Model Town, Lucknow - 915922",
+  "rto_code": "MH14",
+  "date_of_issue": "2018-11-06",
+  "date_of_validity": "2038-11-06",
+  "vehicle_class": [
+    "HMV"
+  ],
+  "blood_group": "AB-",
+  "issuing_authority": "RTO MH14",
+  "country": "India",
+  "split": "train"
+}

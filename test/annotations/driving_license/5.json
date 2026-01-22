@@ -1,0 +1,22 @@
+{
+  "image_file": "5.jpg",
+  "document_type": "Driving License",
+  "first_name": "MAMTA",
+  "last_name": "SAXENA",
+  "name": "MAMTA SAXENA",
+  "date_of_birth": "1946-06-22",
+  "gender": "F",
+  "document_number": "MH04-20138043503",
+  "address": "Flat 10, Building 18, Nehru Street, Mumbai - 368355",
+  "rto_code": "MH04",
+  "date_of_issue": "2019-05-02",
+  "date_of_validity": "2039-05-02",
+  "vehicle_class": [
+    "MCWG",
+    "TRANS"
+  ],
+  "blood_group": "O-",
+  "issuing_authority": "RTO MH04",
+  "country": "India",
+  "split": "test"
+}

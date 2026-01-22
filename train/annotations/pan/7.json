@@ -1,0 +1,15 @@
+{
+  "image_file": "7.png",
+  "document_type": "PAN",
+  "first_name": "VIKRAM",
+  "last_name": "MENON",
+  "name": "VIKRAM MENON",
+  "father_name": "PRADEEP MENON",
+  "date_of_birth": "1965-11-18",
+  "gender": "M",
+  "document_number": "ZOJLH4777D",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

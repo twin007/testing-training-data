@@ -1,0 +1,15 @@
+{
+  "image_file": "9.png",
+  "document_type": "PAN",
+  "first_name": "RITA",
+  "last_name": "BHATIA",
+  "name": "RITA BHATIA",
+  "father_name": "SUNIL BHATIA",
+  "date_of_birth": "1998-10-19",
+  "gender": "F",
+  "document_number": "FREEB1043N",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

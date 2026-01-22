@@ -1,0 +1,14 @@
+{
+  "image_file": "6360300700_aadhar_front_img_600479_1656781935_jpg.rf.2e39685a13c2a2c6069b997d05867a63.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SAVITA",
+  "last_name": "GOEL",
+  "name": "SAVITA GOEL",
+  "date_of_birth": "1995-11-11",
+  "gender": "F",
+  "document_number": "XXXX XXXX 6138",
+  "address": "339, Civil Lines, Kolkata, West Bengal - 299122",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

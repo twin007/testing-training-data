@@ -1,0 +1,19 @@
+{
+  "image_file": "20.png",
+  "document_type": "Passport",
+  "first_name": "MAMTA",
+  "last_name": "NAIR",
+  "name": "MAMTA NAIR",
+  "date_of_birth": "1978-07-16",
+  "gender": "F",
+  "document_number": "C4558545",
+  "address": "51/12, Hill Road, Near Main Market, Surat, Gujarat - 776149",
+  "place_of_birth": "Indore",
+  "place_of_issue": "Coimbatore",
+  "date_of_issue": "2018-03-04",
+  "date_of_expiry": "2028-03-04",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

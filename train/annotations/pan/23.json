@@ -1,0 +1,15 @@
+{
+  "image_file": "23.png",
+  "document_type": "PAN",
+  "first_name": "VIKRAM",
+  "last_name": "MISHRA",
+  "name": "VIKRAM MISHRA",
+  "father_name": "KRISHNA MISHRA",
+  "date_of_birth": "2007-12-17",
+  "gender": "M",
+  "document_number": "ZUJLJ9289U",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

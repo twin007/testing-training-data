@@ -1,0 +1,15 @@
+{
+  "image_file": "17.png",
+  "document_type": "PAN",
+  "first_name": "ROHIT",
+  "last_name": "SINGH",
+  "name": "ROHIT SINGH",
+  "father_name": "SURESH SINGH",
+  "date_of_birth": "1994-01-28",
+  "gender": "M",
+  "document_number": "VHJHS3073I",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

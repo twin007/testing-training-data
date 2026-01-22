@@ -1,0 +1,15 @@
+{
+  "image_file": "32.png",
+  "document_type": "PAN",
+  "first_name": "MUKESH",
+  "last_name": "GUPTA",
+  "name": "MUKESH GUPTA",
+  "father_name": "PRADEEP GUPTA",
+  "date_of_birth": "1974-03-21",
+  "gender": "M",
+  "document_number": "BNQML1845G",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

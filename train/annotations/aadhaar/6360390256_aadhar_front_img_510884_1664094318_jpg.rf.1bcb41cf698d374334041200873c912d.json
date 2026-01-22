@@ -1,0 +1,14 @@
+{
+  "image_file": "6360390256_aadhar_front_img_510884_1664094318_jpg.rf.1bcb41cf698d374334041200873c912d.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "ARUN",
+  "last_name": "GOEL",
+  "name": "ARUN GOEL",
+  "date_of_birth": "1974-03-10",
+  "gender": "M",
+  "document_number": "XXXX XXXX 1152",
+  "address": "123, Tagore Lane, Patna, Bihar - 237235",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

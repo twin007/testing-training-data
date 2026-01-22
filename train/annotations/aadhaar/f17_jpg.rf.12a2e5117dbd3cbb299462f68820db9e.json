@@ -1,0 +1,14 @@
+{
+  "image_file": "f17_jpg.rf.12a2e5117dbd3cbb299462f68820db9e.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SHOBHA",
+  "last_name": "JOSHI",
+  "name": "SHOBHA JOSHI",
+  "date_of_birth": "1965-03-06",
+  "gender": "F",
+  "document_number": "XXXX XXXX 8454",
+  "address": "443/13, Lake View, Near Main Market, Delhi, Delhi - 272634",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

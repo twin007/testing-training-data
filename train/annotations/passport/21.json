@@ -1,0 +1,19 @@
+{
+  "image_file": "21.png",
+  "document_type": "Passport",
+  "first_name": "RADHA",
+  "last_name": "BANSAL",
+  "name": "RADHA BANSAL",
+  "date_of_birth": "2006-04-27",
+  "gender": "F",
+  "document_number": "L4713925",
+  "address": "Flat 7, Building 8, Sector, Patna - 962367",
+  "place_of_birth": "Surat",
+  "place_of_issue": "Bengaluru",
+  "date_of_issue": "2015-11-14",
+  "date_of_expiry": "2025-11-14",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

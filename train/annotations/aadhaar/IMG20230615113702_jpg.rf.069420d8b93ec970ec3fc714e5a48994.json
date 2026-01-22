@@ -1,0 +1,14 @@
+{
+  "image_file": "IMG20230615113702_jpg.rf.069420d8b93ec970ec3fc714e5a48994.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "ARUN",
+  "last_name": "SHAH",
+  "name": "ARUN SHAH",
+  "date_of_birth": "1977-10-14",
+  "gender": "M",
+  "document_number": "XXXX XXXX 7596",
+  "address": "217, Green Park, Indore, Madhya Pradesh - 864491",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

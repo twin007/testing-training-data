@@ -1,0 +1,15 @@
+{
+  "image_file": "20.png",
+  "document_type": "PAN",
+  "first_name": "SITA",
+  "last_name": "AGARWAL",
+  "name": "SITA AGARWAL",
+  "father_name": "MOHAN AGARWAL",
+  "date_of_birth": "1989-10-11",
+  "gender": "F",
+  "document_number": "CZTSC3725W",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

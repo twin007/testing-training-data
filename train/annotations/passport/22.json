@@ -1,0 +1,19 @@
+{
+  "image_file": "22.png",
+  "document_type": "Passport",
+  "first_name": "RADHA",
+  "last_name": "BANSAL",
+  "name": "RADHA BANSAL",
+  "date_of_birth": "2008-06-26",
+  "gender": "F",
+  "document_number": "B7216461",
+  "address": "Flat 27, Building 4, Industrial Area, Kochi - 715870",
+  "place_of_birth": "Jaipur",
+  "place_of_issue": "Pune",
+  "date_of_issue": "2024-07-27",
+  "date_of_expiry": "2034-07-27",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "image_file": "36.png",
+  "document_type": "PAN",
+  "first_name": "KIRAN",
+  "last_name": "NAIR",
+  "name": "KIRAN NAIR",
+  "father_name": "RAKESH NAIR",
+  "date_of_birth": "1997-04-19",
+  "gender": "M",
+  "document_number": "ZUQDZ3068Q",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

@@ -1,0 +1,14 @@
+{
+  "image_file": "e17_jpg.rf.0861e52ec9af70cbdc17b7941b8f9fb0.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "AMIT",
+  "last_name": "MISHRA",
+  "name": "AMIT MISHRA",
+  "date_of_birth": "1988-10-10",
+  "gender": "M",
+  "document_number": "XXXX XXXX 2113",
+  "address": "258, Cantonment Area, Hyderabad, Telangana - 159642",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "image_file": "21.png",
+  "document_type": "PAN",
+  "first_name": "GEETA",
+  "last_name": "CHOPRA",
+  "name": "GEETA CHOPRA",
+  "father_name": "RAVI CHOPRA",
+  "date_of_birth": "1953-05-07",
+  "gender": "F",
+  "document_number": "AGVQG8758V",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "image_file": "6.png",
+  "document_type": "PAN",
+  "first_name": "DEEPAK",
+  "last_name": "PANDEY",
+  "name": "DEEPAK PANDEY",
+  "father_name": "KRISHNA PANDEY",
+  "date_of_birth": "2005-07-23",
+  "gender": "M",
+  "document_number": "FAGMW2193O",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

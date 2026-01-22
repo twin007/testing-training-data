@@ -1,0 +1,15 @@
+{
+  "image_file": "2.png",
+  "document_type": "PAN",
+  "first_name": "NARESH",
+  "last_name": "SINHA",
+  "name": "NARESH SINHA",
+  "father_name": "RAMESH SINHA",
+  "date_of_birth": "1972-03-08",
+  "gender": "M",
+  "document_number": "DEPTD2143I",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

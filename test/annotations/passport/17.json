@@ -1,0 +1,19 @@
+{
+  "image_file": "17.png",
+  "document_type": "Passport",
+  "first_name": "DIVYA",
+  "last_name": "SINHA",
+  "name": "DIVYA SINHA",
+  "date_of_birth": "1996-08-23",
+  "gender": "F",
+  "document_number": "J1942411",
+  "address": "330, Phase, Chandigarh, Punjab - 757685",
+  "place_of_birth": "Lucknow",
+  "place_of_issue": "Bhopal",
+  "date_of_issue": "2022-08-15",
+  "date_of_expiry": "2032-08-15",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "test"
+}

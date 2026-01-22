@@ -1,0 +1,19 @@
+{
+  "image_file": "12.png",
+  "document_type": "Passport",
+  "first_name": "RANI",
+  "last_name": "MEHTA",
+  "name": "RANI MEHTA",
+  "date_of_birth": "1983-02-27",
+  "gender": "F",
+  "document_number": "Y6174418",
+  "address": "140/12, Tilak Road, Near Main Market, Vadodara, Gujarat - 219346",
+  "place_of_birth": "Vadodara",
+  "place_of_issue": "Delhi",
+  "date_of_issue": "2024-09-06",
+  "date_of_expiry": "2034-09-06",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,14 @@
+{
+  "image_file": "IMG20230615112733_jpg.rf.56c05563c997749fb5167e27a1727eaf.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "RANI",
+  "last_name": "MISHRA",
+  "name": "RANI MISHRA",
+  "date_of_birth": "1954-12-21",
+  "gender": "F",
+  "document_number": "XXXX XXXX 5002",
+  "address": "38, Industrial Area, Pune, Maharashtra - 630458",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

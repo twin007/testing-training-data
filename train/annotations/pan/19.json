@@ -1,0 +1,15 @@
+{
+  "image_file": "19.png",
+  "document_type": "PAN",
+  "first_name": "AMIT",
+  "last_name": "TIWARI",
+  "name": "AMIT TIWARI",
+  "father_name": "NARESH TIWARI",
+  "date_of_birth": "1972-03-17",
+  "gender": "M",
+  "document_number": "LEBYM2070M",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

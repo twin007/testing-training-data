@@ -1,0 +1,15 @@
+{
+  "image_file": "33.png",
+  "document_type": "PAN",
+  "first_name": "SHRUTI",
+  "last_name": "SINGH",
+  "name": "SHRUTI SINGH",
+  "father_name": "NARESH SINGH",
+  "date_of_birth": "1985-07-02",
+  "gender": "F",
+  "document_number": "UGQKC6383V",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "test"
+}

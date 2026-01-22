@@ -1,0 +1,19 @@
+{
+  "image_file": "15.png",
+  "document_type": "Passport",
+  "first_name": "ANITA",
+  "last_name": "KHANNA",
+  "name": "ANITA KHANNA",
+  "date_of_birth": "2008-12-16",
+  "gender": "F",
+  "document_number": "D6243691",
+  "address": "59/15, Industrial Area, Near Main Market, Pune, Maharashtra - 550961",
+  "place_of_birth": "Kochi",
+  "place_of_issue": "Kochi",
+  "date_of_issue": "2022-07-24",
+  "date_of_expiry": "2032-07-24",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

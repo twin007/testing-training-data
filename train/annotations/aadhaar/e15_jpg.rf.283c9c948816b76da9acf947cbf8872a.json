@@ -1,0 +1,14 @@
+{
+  "image_file": "e15_jpg.rf.283c9c948816b76da9acf947cbf8872a.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "RAJESH",
+  "last_name": "PILLAI",
+  "name": "RAJESH PILLAI",
+  "date_of_birth": "1960-06-29",
+  "gender": "M",
+  "document_number": "XXXX XXXX 6947",
+  "address": "277, Cantonment Area, Mumbai, Maharashtra - 728038",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

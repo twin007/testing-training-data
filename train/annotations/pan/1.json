@@ -1,0 +1,15 @@
+{
+  "image_file": "1.png",
+  "document_type": "PAN",
+  "first_name": "RAMESH",
+  "last_name": "NAIR",
+  "name": "RAMESH NAIR",
+  "father_name": "MUKESH NAIR",
+  "date_of_birth": "2004-02-07",
+  "gender": "M",
+  "document_number": "DRSYN9090O",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "image_file": "30.png",
+  "document_type": "PAN",
+  "first_name": "ANJALI",
+  "last_name": "MALHOTRA",
+  "name": "ANJALI MALHOTRA",
+  "father_name": "MANOJ MALHOTRA",
+  "date_of_birth": "1992-10-07",
+  "gender": "F",
+  "document_number": "IXCDJ3503W",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

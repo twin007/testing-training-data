@@ -1,0 +1,22 @@
+{
+  "image_file": "8.jpg",
+  "document_type": "Driving License",
+  "first_name": "ROHIT",
+  "last_name": "SINGH",
+  "name": "ROHIT SINGH",
+  "date_of_birth": "1996-01-22",
+  "gender": "M",
+  "document_number": "WB01-20192421349",
+  "address": "348, Lake View, Lucknow, Uttar Pradesh - 364236",
+  "rto_code": "WB01",
+  "date_of_issue": "2017-06-29",
+  "date_of_validity": "2037-06-29",
+  "vehicle_class": [
+    "HGMV",
+    "LMV"
+  ],
+  "blood_group": "AB+",
+  "issuing_authority": "RTO WB01",
+  "country": "India",
+  "split": "train"
+}

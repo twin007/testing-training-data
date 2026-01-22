@@ -1,0 +1,21 @@
+{
+  "image_file": "4.jpg",
+  "document_type": "Driving License",
+  "first_name": "KIRAN",
+  "last_name": "BHATIA",
+  "name": "KIRAN BHATIA",
+  "date_of_birth": "1992-04-14",
+  "gender": "M",
+  "document_number": "UP03-20246865064",
+  "address": "House No. 436, Patel Colony, Lucknow, Uttar Pradesh",
+  "rto_code": "UP03",
+  "date_of_issue": "2021-02-16",
+  "date_of_validity": "2041-02-16",
+  "vehicle_class": [
+    "HGMV"
+  ],
+  "blood_group": "A+",
+  "issuing_authority": "RTO UP03",
+  "country": "India",
+  "split": "train"
+}

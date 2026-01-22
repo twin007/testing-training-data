@@ -1,0 +1,19 @@
+{
+  "image_file": "11.png",
+  "document_type": "Passport",
+  "first_name": "ASHOK",
+  "last_name": "BHATIA",
+  "name": "ASHOK BHATIA",
+  "date_of_birth": "1995-11-27",
+  "gender": "M",
+  "document_number": "A4026879",
+  "address": "189, Patel Colony, Jaipur, Rajasthan - 701987",
+  "place_of_birth": "Jaipur",
+  "place_of_issue": "Jaipur",
+  "date_of_issue": "2024-12-02",
+  "date_of_expiry": "2034-12-02",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

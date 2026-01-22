@@ -1,0 +1,19 @@
+{
+  "image_file": "4.png",
+  "document_type": "Passport",
+  "first_name": "AMIT",
+  "last_name": "KHANNA",
+  "name": "AMIT KHANNA",
+  "date_of_birth": "1975-12-03",
+  "gender": "M",
+  "document_number": "L3475548",
+  "address": "House No. 125, Shastri Nagar, Visakhapatnam, Andhra Pradesh",
+  "place_of_birth": "Ahmedabad",
+  "place_of_issue": "Coimbatore",
+  "date_of_issue": "2024-04-20",
+  "date_of_expiry": "2034-04-20",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

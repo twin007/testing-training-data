@@ -1,0 +1,14 @@
+{
+  "image_file": "d65_jpg.rf.b7f0e4d6af4f682ac55ad3a5320b9cfd.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "REKHA",
+  "last_name": "PILLAI",
+  "name": "REKHA PILLAI",
+  "date_of_birth": "1977-11-15",
+  "gender": "F",
+  "document_number": "XXXX XXXX 8573",
+  "address": "House No. 108, Tagore Lane, Bengaluru, Karnataka",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

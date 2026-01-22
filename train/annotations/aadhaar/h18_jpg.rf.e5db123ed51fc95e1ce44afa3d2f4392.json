@@ -1,0 +1,14 @@
+{
+  "image_file": "h18_jpg.rf.e5db123ed51fc95e1ce44afa3d2f4392.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "VIKRAM",
+  "last_name": "GOEL",
+  "name": "VIKRAM GOEL",
+  "date_of_birth": "2002-08-14",
+  "gender": "M",
+  "document_number": "XXXX XXXX 5562",
+  "address": "House No. 31, Subhash Marg, Bengaluru, Karnataka",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

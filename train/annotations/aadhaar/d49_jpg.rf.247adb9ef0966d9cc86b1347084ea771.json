@@ -1,0 +1,14 @@
+{
+  "image_file": "d49_jpg.rf.247adb9ef0966d9cc86b1347084ea771.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "MAMTA",
+  "last_name": "ARORA",
+  "name": "MAMTA ARORA",
+  "date_of_birth": "1992-06-07",
+  "gender": "F",
+  "document_number": "XXXX XXXX 4608",
+  "address": "House No. 232, Patel Colony, Ahmedabad, Gujarat",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

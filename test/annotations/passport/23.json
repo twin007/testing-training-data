@@ -1,0 +1,19 @@
+{
+  "image_file": "23.png",
+  "document_type": "Passport",
+  "first_name": "SNEHA",
+  "last_name": "AGARWAL",
+  "name": "SNEHA AGARWAL",
+  "date_of_birth": "1983-06-22",
+  "gender": "F",
+  "document_number": "D5082173",
+  "address": "Flat 11, Building 20, Patel Colony, Patna - 121869",
+  "place_of_birth": "Kochi",
+  "place_of_issue": "Kochi",
+  "date_of_issue": "2020-02-15",
+  "date_of_expiry": "2030-02-15",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "test"
+}

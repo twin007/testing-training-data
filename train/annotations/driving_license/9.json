@@ -1,0 +1,21 @@
+{
+  "image_file": "9.jpg",
+  "document_type": "Driving License",
+  "first_name": "RAJESH",
+  "last_name": "KUMAR",
+  "name": "RAJESH KUMAR",
+  "date_of_birth": "1952-12-03",
+  "gender": "M",
+  "document_number": "GJ02-20163587931",
+  "address": "152, Patel Colony, Vadodara, Gujarat - 908320",
+  "rto_code": "GJ02",
+  "date_of_issue": "2020-11-12",
+  "date_of_validity": "2040-11-12",
+  "vehicle_class": [
+    "TRANS"
+  ],
+  "blood_group": "B+",
+  "issuing_authority": "RTO GJ02",
+  "country": "India",
+  "split": "train"
+}

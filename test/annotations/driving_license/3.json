@@ -1,0 +1,23 @@
+{
+  "image_file": "3.jpg",
+  "document_type": "Driving License",
+  "first_name": "SURESH",
+  "last_name": "CHOPRA",
+  "name": "SURESH CHOPRA",
+  "date_of_birth": "1990-11-04",
+  "gender": "M",
+  "document_number": "KA01-20164142605",
+  "address": "House No. 306, Industrial Area, Mumbai, Maharashtra",
+  "rto_code": "KA01",
+  "date_of_issue": "2021-01-01",
+  "date_of_validity": "2041-01-01",
+  "vehicle_class": [
+    "HMV",
+    "LMV",
+    "TRANS"
+  ],
+  "blood_group": "A-",
+  "issuing_authority": "RTO KA01",
+  "country": "India",
+  "split": "test"
+}

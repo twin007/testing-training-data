@@ -1,0 +1,14 @@
+{
+  "image_file": "g6_jpg.rf.04386fb444d2c47e139f320d54f23c05.jpg",
+  "document_type": "Aadhaar",
+  "first_name": "SANJAY",
+  "last_name": "KAPOOR",
+  "name": "SANJAY KAPOOR",
+  "date_of_birth": "1996-05-12",
+  "gender": "M",
+  "document_number": "XXXX XXXX 3266",
+  "address": "House No. 276, Tagore Lane, Visakhapatnam, Andhra Pradesh",
+  "issuing_authority": "UIDAI",
+  "country": "India",
+  "split": "train"
+}

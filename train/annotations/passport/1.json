@@ -1,0 +1,19 @@
+{
+  "image_file": "1.png",
+  "document_type": "Passport",
+  "first_name": "MANOJ",
+  "last_name": "VERMA",
+  "name": "MANOJ VERMA",
+  "date_of_birth": "1957-05-16",
+  "gender": "M",
+  "document_number": "R9453010",
+  "address": "380/3, Green Park, Near Main Market, Vadodara, Gujarat - 219169",
+  "place_of_birth": "Chennai",
+  "place_of_issue": "Ahmedabad",
+  "date_of_issue": "2023-10-31",
+  "date_of_expiry": "2033-10-31",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

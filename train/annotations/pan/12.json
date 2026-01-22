@@ -1,0 +1,15 @@
+{
+  "image_file": "12.png",
+  "document_type": "PAN",
+  "first_name": "KAVITA",
+  "last_name": "BANSAL",
+  "name": "KAVITA BANSAL",
+  "father_name": "ROHIT BANSAL",
+  "date_of_birth": "1975-08-16",
+  "gender": "F",
+  "document_number": "KHDKY3851T",
+  "address": null,
+  "issuing_authority": "Income Tax Department, Government of India",
+  "country": "India",
+  "split": "train"
+}

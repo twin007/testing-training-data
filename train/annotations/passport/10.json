@@ -1,0 +1,19 @@
+{
+  "image_file": "10.png",
+  "document_type": "Passport",
+  "first_name": "RITU",
+  "last_name": "RAO",
+  "name": "RITU RAO",
+  "date_of_birth": "1977-06-29",
+  "gender": "F",
+  "document_number": "N8043620",
+  "address": "4, Rajiv Gandhi Road, Kolkata, West Bengal - 693830",
+  "place_of_birth": "Pune",
+  "place_of_issue": "Indore",
+  "date_of_issue": "2016-09-28",
+  "date_of_expiry": "2026-09-28",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

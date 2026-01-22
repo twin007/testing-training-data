@@ -1,0 +1,19 @@
+{
+  "image_file": "9.png",
+  "document_type": "Passport",
+  "first_name": "DIVYA",
+  "last_name": "IYER",
+  "name": "DIVYA IYER",
+  "date_of_birth": "1979-08-01",
+  "gender": "F",
+  "document_number": "U2006313",
+  "address": "Flat 6, Building 3, Shastri Nagar, Nagpur - 170394",
+  "place_of_birth": "Kolkata",
+  "place_of_issue": "Visakhapatnam",
+  "date_of_issue": "2016-07-09",
+  "date_of_expiry": "2026-07-09",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}

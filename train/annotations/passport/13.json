@@ -1,0 +1,19 @@
+{
+  "image_file": "13.png",
+  "document_type": "Passport",
+  "first_name": "RITU",
+  "last_name": "GOEL",
+  "name": "RITU GOEL",
+  "date_of_birth": "1973-02-10",
+  "gender": "F",
+  "document_number": "U3276065",
+  "address": "Flat 3, Building 10, Green Park, Chennai - 246566",
+  "place_of_birth": "Ahmedabad",
+  "place_of_issue": "Patna",
+  "date_of_issue": "2016-02-19",
+  "date_of_expiry": "2026-02-19",
+  "nationality": "INDIAN",
+  "issuing_authority": "Ministry of External Affairs",
+  "country": "India",
+  "split": "train"
+}
